@@ -1,0 +1,5 @@
+Metric,PearsonCorrelationWithSolar
+MeanAbsoluteVoltageDeviation,0.998158541926032
+TotalBranchFlowRedistribution,0.999963730719843
+ActivePowerLoss,-0.993115203656705
+NodeGraphSmoothness,0.972154994911641

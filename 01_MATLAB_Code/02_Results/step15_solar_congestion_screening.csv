@@ -1,0 +1,2 @@
+SolarBus,CapacityMultiplier,SolarOutputMW,NewOverloadedBranches,UnmitigatedMaxLoadingPercent,TotalUnmitigatedOverloads,ConstrainedMaxLoadingPercent,ConstrainedOverloads,VoltageLimitsOK,GeneratorPLimitsOK,GeneratorQLimitsOK,OverloadsResolved
+4,1,39.18,3,174.527656478468,3,99.9999728572581,0,1,1,1,1
